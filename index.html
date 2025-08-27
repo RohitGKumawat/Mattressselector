@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mattress Price Selector</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h2>Select Mattress Type, Size, and Price</h2>
+
+<!-- Mattress Type Dropdown -->
+<div class="dropdown">
+    <label for="mattressType">Mattress Type:</label>
+    <select id="mattressType">
+        <option value="" disabled selected>Select Type</option>
+        <option value="single">Single</option>
+        <option value="double">Double</option>
+        <option value="queen">Queen</option>
+        <option value="king">King</option>
+    </select>
+</div>
+
+<!-- Mattress Size Dropdown -->
+<div class="dropdown">
+    <label for="mattressSize">Mattress Size:</label>
+    <select id="mattressSize" disabled>
+        <option value="" disabled selected>Select Size</option>
+    </select>
+</div>
+
+<!-- Mattress Price Selection -->
+<div id="priceDisplay" class="hidden">
+    <h3>Prices for <span id="selectedSize"></span></h3>
+    <div>
+        <input type="radio" id="price4" name="price" value="price4">
+        <label for="price4">4" MRP: <span id="price4Display"></span></label>
+    </div>
+    <div>
+        <input type="radio" id="price5" name="price" value="price5">
+        <label for="price5">5" MRP: <span id="price5Display"></span></label>
+    </div>
+    <div>
+        <input type="radio" id="price6" name="price" value="price6">
+        <label for="price6">6" MRP: <span id="price6Display"></span></label>
+    </div>
+</div>
+
+<!-- Selected Price Display -->
+<div id="selectedPriceDisplay" class="hidden">
+    <h3>Selected Price: <span id="finalPrice"></span></h3>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
